@@ -18,7 +18,8 @@
 | [HU012](https://github.com/migueltovarb/ISWElectiva110202-9/issues/12) | Consultar Historial de Movimientos de un Producto |
 | [HU013](https://github.com/migueltovarb/ISWElectiva110202-9/issues/13) | Bloquear Ventas de Productos sin Stock Suficiente |
 | [HU014](https://github.com/migueltovarb/ISWElectiva110202-9/issues/14) | Registrar Perfil de Clientes |
-| [HU015](https://github.com/migueltovarb/ISWElectiva110202-9/issues/15) | Configurar Promociones y Descuentos Especiales |
-| [HU016](https://github.com/migueltovarb/ISWElectiva110202-9/issues/16) | Generar Reportes Personalizados de Ventas |
-| [HU017](https://github.com/migueltovarb/ISWElectiva110202-9/issues/17) | Realizar Ventas de Productos |
-| [HU018](https://github.com/migueltovarb/ISWElectiva110202-9/issues/18) | Generar Factura en PDF |
+| [HU015](https://github.com/migueltovarb/ISWElectiva110202-9/issues/15) | Registrar Pagos Parciales de Clientes con Crédito |
+| [HU016](https://github.com/migueltovarb/ISWElectiva110202-9/issues/16) | Configurar Promociones y Descuentos Especiales |
+| [HU017](https://github.com/migueltovarb/ISWElectiva110202-9/issues/17) | Generar Reportes Personalizados de Ventas |
+| [HU018](https://github.com/migueltovarb/ISWElectiva110202-9/issues/18) | Realizar Ventas de Productos |
+| [HU019](https://github.com/migueltovarb/ISWElectiva110202-9/issues/19) | Generar Factura en PDF |
