@@ -428,3 +428,5 @@ El sistema debe poder integrarse con otros sistemas externos.
 
 ---
 
+### Diagrama de escenarios de calidad 
+![WhatsApp Image 2025-02-28 at 7 16 59 AM](https://github.com/user-attachments/assets/ba904048-ce83-4a73-b076-cb076a62ae6e)
