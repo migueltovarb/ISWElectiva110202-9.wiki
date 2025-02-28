@@ -1,4 +1,4 @@
-# Requisitos Funcionales
+# Requisitos Funcionales Sofware DubleSSInventary
 
 ## Historias de Usuario
 
