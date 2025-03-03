@@ -52,7 +52,6 @@ El sistema está diseñado para ser utilizado por **administradores, vendedores 
 El desarrollo del sistema está sujeto a las siguientes restricciones:
 
 ### Restricciones de Negocio:
-- **Presupuesto limitado**: El proyecto debe desarrollarse dentro de un presupuesto ajustado, priorizando funcionalidades críticas.
 - **Tiempo de entrega**: El sistema debe estar operativo en un plazo máximo de 4 meses.
 - **Cumplimiento normativo**: Debe cumplir con las regulaciones locales de facturación electrónica y protección de datos.
 - **Escalabilidad**: El sistema debe poder crecer junto con el negocio, soportando un aumento en el número de usuarios y transacciones.
