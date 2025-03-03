@@ -24,13 +24,13 @@
 | [HU018](https://github.com/migueltovarb/ISWElectiva110202-9/issues/18) | Realizar Ventas de Productos |
 | [HU019](https://github.com/migueltovarb/ISWElectiva110202-9/issues/19) | Generar Factura en PDF |
 
-# User Story Map
+## User Story Map
 
 Este es el **User Story Map** para el proyecto actual. Puedes acceder al tablero de Miro usando el siguiente enlace:
 
 [Acceder al User Story Map en Miro](https://miro.com/welcomeonboard/S21WOHdvT3BiR3JPdDcvc2FGcEFRenBFQ2dzUmF3R0FCdlpXaHNpOUtEKzYzUDVTWHFSZjZweDlKWXhBQmRWbDBXU1dWNWhtbUZ3N25oMGFLTVQ3L3Y5SVZjbUZvakxkcHJRbFlwMm9KNzhxMlpCc29JRHE3VzQ1ZHFxV1hmaUR0R2lncW1vRmFBVnlLcVJzTmdFdlNRPT0hdjE=?share_link_id=747204227377)
 
-# Requisitos No Funcionales Arquitectura y Escenarios de Calidad
+## Requisitos No Funcionales Arquitectura y Escenarios de Calidad
 
 # Arquitectura del Programa
 
