@@ -106,7 +106,7 @@ La arquitectura del sistema se basa en los siguientes principios:
 Esta arquitectura garantiza que el sistema cumpla con los **objetivos de negocio**, respete las **restricciones** impuestas y utilice **tecnologías modernas y confiables** para su implementación.
 
 ---
-## Escenarios de calidad 
+# Escenarios de calidad 
 ## 1. **Seguridad**
 El sistema debe garantizar la protección de datos sensibles y prevenir accesos no autorizados.
 
