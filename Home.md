@@ -37,12 +37,12 @@ Este es el **User Story Map** para el proyecto actual. Puedes acceder al tablero
 ---
 
 ## 1. **Objetivo de Negocio**
-El objetivo principal del sistema de gestión de inventario es **optimizar y automatizar los procesos de control de inventario, ventas y compras**, con el fin de mejorar la eficiencia operativa, reducir errores humanos y aumentar la rentabilidad del negocio. Esto se logra mediante:
+El objetivo principal del sistema de gestión de inventario es **optimizar y automatizar los procesos de control de inventario**, con el fin de mejorar la eficiencia operativa, reducir errores humanos y aumentar la rentabilidad del negocio. Esto se logra mediante:
 
 - **Registro preciso de productos**: Mantener un control detallado de entradas, salidas y stock disponible.
 - **Gestión de ventas y compras**: Facilitar la venta de productos y la compra a proveedores, con integración de descuentos y promociones.
 - **Reportes y análisis**: Generar reportes personalizados para la toma de decisiones estratégicas.
-- **Seguridad y confiabilidad**: Proteger los datos sensibles y garantizar la disponibilidad del sistema en todo momento.
+- **Seguridad y confiabilidad**: garantizar la disponibilidad del sistema en todo momento.
 
 El sistema está diseñado para ser utilizado por **administradores, vendedores y encargados de almacén**, que aseguran un uso adecuado y seguro.
 
