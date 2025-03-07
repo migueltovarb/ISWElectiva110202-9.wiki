@@ -23,7 +23,7 @@
 | [HU017](https://github.com/migueltovarb/ISWElectiva110202-9/issues/17) | Generar Reportes Personalizados de Ventas |
 | [HU018](https://github.com/migueltovarb/ISWElectiva110202-9/issues/18) | Realizar Ventas y salidas de Productos |
 | [HU019](https://github.com/migueltovarb/ISWElectiva110202-9/issues/19) | Generación Reporte de Salida de Productos PDF |
-| [HU020](https://github.com/migueltovarb/ISWElectiva110202-9/issues/20) | Generación Reporte de Salida de Productos PDF |
+| [HU020](https://github.com/migueltovarb/ISWElectiva110202-9/issues/20) | Visualizar Inventario |
 
 ## User Story Map
 
