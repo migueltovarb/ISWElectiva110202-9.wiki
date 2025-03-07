@@ -21,8 +21,9 @@
 | [HU015](https://github.com/migueltovarb/ISWElectiva110202-9/issues/15) | Registrar Pagos Parciales de Clientes con Crédito |
 | [HU016](https://github.com/migueltovarb/ISWElectiva110202-9/issues/16) | Configurar Promociones y Descuentos Especiales |
 | [HU017](https://github.com/migueltovarb/ISWElectiva110202-9/issues/17) | Generar Reportes Personalizados de Ventas |
-| [HU018](https://github.com/migueltovarb/ISWElectiva110202-9/issues/18) | Realizar Ventas de Productos |
-| [HU019](https://github.com/migueltovarb/ISWElectiva110202-9/issues/19) | Generación Reporte de Salida de Productos |
+| [HU018](https://github.com/migueltovarb/ISWElectiva110202-9/issues/18) | Realizar Ventas y salidas de Productos |
+| [HU019](https://github.com/migueltovarb/ISWElectiva110202-9/issues/19) | Generación Reporte de Salida de Productos PDF |
+| [HU020](https://github.com/migueltovarb/ISWElectiva110202-9/issues/20) | Generación Reporte de Salida de Productos PDF |
 
 ## User Story Map
 
