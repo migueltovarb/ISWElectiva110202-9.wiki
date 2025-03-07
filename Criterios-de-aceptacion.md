@@ -1,1 +1,326 @@
-aa
+## Requisitos No Funcionales Arquitectura y Escenarios de Calidad
+
+
+# Escenarios de calidad 
+## 1. **Seguridad**
+El sistema debe garantizar la protección de datos sensibles y prevenir accesos no autorizados.
+
+### Escenario 1: Acceso no autorizado
+
+| **Elemento**         | **Descripción**                                                                 |
+|-----------------------|---------------------------------------------------------------------------------|
+| **Fuente**            | Usuario no autorizado (externo o interno).                                      |
+| **Estímulo**          | Intento de acceso no autorizado al sistema o a datos sensibles.                 |
+| **Artefacto**         | Sistema de autenticación y control de acceso.                                   |
+| **Ambiente**          | Entorno de producción o desarrollo.                                             |
+| **Respuesta**         | El sistema bloquea el acceso y registra el intento en un log de seguridad.      |
+| **Medida de Respuesta**| El acceso no autorizado es bloqueado en menos de 2 segundos.                    |
+
+### Escenario 2: Ataque de fuerza bruta
+
+| **Elemento**         | **Descripción**                                                                 |
+|-----------------------|---------------------------------------------------------------------------------|
+| **Fuente**            | Atacante externo.                                                               |
+| **Estímulo**          | Múltiples intentos fallidos de inicio de sesión en un corto período de tiempo.  |
+| **Artefacto**         | Sistema de autenticación y bloqueo de cuentas.                                  |
+| **Ambiente**          | Entorno de producción.                                                          |
+| **Respuesta**         | El sistema bloquea la cuenta temporalmente y notifica al administrador.         |
+| **Medida de Respuesta**| La cuenta se bloquea después de 5 intentos fallidos en menos de 1 minuto.       |
+
+### Escenario 3: Fuga de datos
+
+| **Elemento**         | **Descripción**                                                                 |
+|-----------------------|---------------------------------------------------------------------------------|
+| **Fuente**            | Usuario interno con acceso no autorizado.                                       |
+| **Estímulo**          | Intento de exportar datos sensibles (ejemplo: lista de clientes).               |
+| **Artefacto**         | Sistema de monitoreo y prevención de fugas de datos.                            |
+| **Ambiente**          | Entorno de producción.                                                          |
+| **Respuesta**         | El sistema bloquea la acción y notifica al administrador.                       |
+| **Medida de Respuesta**| La acción se bloquea en menos de 1 segundo.                                     |
+
+---
+
+## 2. **Disponibilidad**
+El sistema debe estar disponible el 99.9% del tiempo, incluso durante horas pico.
+
+### Escenario 1: Solicitud durante horas pico
+
+| **Elemento**         | **Descripción**                                                                 |
+|-----------------------|---------------------------------------------------------------------------------|
+| **Fuente**            | Usuario del sistema.                                                            |
+| **Estímulo**          | Solicitud de acceso al sistema durante horas pico.                              |
+| **Artefacto**         | Servidor de aplicaciones y base de datos.                                       |
+| **Ambiente**          | Entorno de producción.                                                          |
+| **Respuesta**         | El sistema está disponible y responde en un tiempo aceptable.                   |
+| **Medida de Respuesta**| El sistema tiene un tiempo de disponibilidad del 99.9% (menos de 9 horas de inactividad al año). |
+
+### Escenario 2: Caída del servidor
+
+| **Elemento**         | **Descripción**                                                                 |
+|-----------------------|---------------------------------------------------------------------------------|
+| **Fuente**            | Fallo en el servidor.                                                           |
+| **Estímulo**          | Caída del servidor principal.                                                   |
+| **Artefacto**         | Sistema de redundancia y balanceo de carga.                                     |
+| **Ambiente**          | Entorno de producción.                                                          |
+| **Respuesta**         | El sistema se redirige automáticamente a un servidor de respaldo.               |
+| **Medida de Respuesta**| El tiempo de recuperación es menor a 1 minuto.                                  |
+
+### Escenario 3: Mantenimiento programado
+
+| **Elemento**         | **Descripción**                                                                 |
+|-----------------------|---------------------------------------------------------------------------------|
+| **Fuente**            | Equipo de TI.                                                                   |
+| **Estímulo**          | Mantenimiento programado del servidor.                                          |
+| **Artefacto**         | Sistema de notificaciones y planificación de mantenimiento.                     |
+| **Ambiente**          | Entorno de producción.                                                          |
+| **Respuesta**         | Los usuarios son notificados con anticipación y el sistema se desconecta temporalmente. |
+| **Medida de Respuesta**| El tiempo de inactividad no supera las 2 horas.                                 |
+
+---
+
+## 3. **Rendimiento**
+El sistema debe responder rápidamente, incluso bajo carga pesada.
+
+### Escenario 1: Consulta compleja
+
+| **Elemento**         | **Descripción**                                                                 |
+|-----------------------|---------------------------------------------------------------------------------|
+| **Fuente**            | Usuario del sistema.                                                            |
+| **Estímulo**          | Realización de una consulta compleja (ejemplo: reporte de ventas anuales).      |
+| **Artefacto**         | Base de datos y servidor de aplicaciones.                                       |
+| **Ambiente**          | Entorno de producción.                                                          |
+| **Respuesta**         | El sistema procesa la consulta y devuelve los resultados.                        |
+| **Medida de Respuesta**| La consulta se completa en menos de 5 segundos.                                 |
+
+### Escenario 2: Carga de datos masiva
+
+| **Elemento**         | **Descripción**                                                                 |
+|-----------------------|---------------------------------------------------------------------------------|
+| **Fuente**            | Usuario del sistema.                                                            |
+| **Estímulo**          | Carga de un archivo con 10,000 registros de productos.                          |
+| **Artefacto**         | Sistema de procesamiento de datos.                                              |
+| **Ambiente**          | Entorno de producción.                                                          |
+| **Respuesta**         | El sistema procesa los datos y los almacena en la base de datos.                 |
+| **Medida de Respuesta**| La carga se completa en menos de 10 minutos.                                    |
+
+### Escenario 3: Uso intensivo de la interfaz
+
+| **Elemento**         | **Descripción**                                                                 |
+|-----------------------|---------------------------------------------------------------------------------|
+| **Fuente**            | Usuario del sistema.                                                            |
+| **Estímulo**          | Navegación intensiva en la interfaz (ejemplo: búsqueda y filtrado de productos). |
+| **Artefacto**         | Interfaz de usuario y servidor de aplicaciones.                                 |
+| **Ambiente**          | Entorno de producción.                                                          |
+| **Respuesta**         | La interfaz responde sin retrasos.                                              |
+| **Medida de Respuesta**| El tiempo de respuesta es menor a 1 segundo.                                    |
+
+---
+
+## 4. **Usabilidad**
+El sistema debe ser fácil de usar para todos los usuarios.
+
+### Escenario 1: Registro de venta
+
+| **Elemento**         | **Descripción**                                                                 |
+|-----------------------|---------------------------------------------------------------------------------|
+| **Fuente**            | Vendedor.                                                                       |
+| **Estímulo**          | Necesidad de registrar una venta rápidamente.                                   |
+| **Artefacto**         | Interfaz de usuario (UI).                                                       |
+| **Ambiente**          | Entorno de producción.                                                          |
+| **Respuesta**         | El usuario completa la venta sin necesidad de asistencia.                        |
+| **Medida de Respuesta**| El 90% de los usuarios completan la tarea en menos de 3 minutos.                |
+
+### Escenario 2: Consulta de inventario
+
+| **Elemento**         | **Descripción**                                                                 |
+|-----------------------|---------------------------------------------------------------------------------|
+| **Fuente**            | Encargado de almacén.                                                           |
+| **Estímulo**          | Necesidad de consultar el stock de un producto.                                 |
+| **Artefacto**         | Interfaz de usuario (UI).                                                       |
+| **Ambiente**          | Entorno de producción.                                                          |
+| **Respuesta**         | El usuario encuentra la información en menos de 3 clics.                        |
+| **Medida de Respuesta**| El 95% de los usuarios encuentran la información en menos de 1 minuto.          |
+
+### Escenario 3: Configuración de promociones
+
+| **Elemento**         | **Descripción**                                                                 |
+|-----------------------|---------------------------------------------------------------------------------|
+| **Fuente**            | Administrador.                                                                  |
+| **Estímulo**          | Necesidad de configurar una promoción.                                          |
+| **Artefacto**         | Interfaz de usuario (UI).                                                       |
+| **Ambiente**          | Entorno de producción.                                                          |
+| **Respuesta**         | El usuario completa la configuración sin errores.                                |
+| **Medida de Respuesta**| El 85% de los usuarios completan la tarea en menos de 5 minutos.                |
+
+---
+
+## 5. **Escalabilidad**
+El sistema debe soportar un crecimiento en el número de usuarios y transacciones.
+
+### Escenario 1: Aumento de usuarios
+
+| **Elemento**         | **Descripción**                                                                 |
+|-----------------------|---------------------------------------------------------------------------------|
+| **Fuente**            | Aumento en el número de usuarios.                                               |
+| **Estímulo**          | Incremento del 50% en el número de usuarios concurrentes.                       |
+| **Artefacto**         | Infraestructura del sistema (servidores, base de datos, etc.).                  |
+| **Ambiente**          | Entorno de producción.                                                          |
+| **Respuesta**         | El sistema maneja la carga adicional sin degradación del rendimiento.            |
+| **Medida de Respuesta**| El tiempo de respuesta no aumenta más del 10% bajo carga adicional.             |
+
+### Escenario 2: Expansión a nuevas sucursales
+
+| **Elemento**         | **Descripción**                                                                 |
+|-----------------------|---------------------------------------------------------------------------------|
+| **Fuente**            | Expansión del negocio.                                                          |
+| **Estímulo**          | Apertura de 3 nuevas sucursales.                                                |
+| **Artefacto**         | Sistema de gestión de inventario.                                               |
+| **Ambiente**          | Entorno de producción.                                                          |
+| **Respuesta**         | El sistema soporta la operación de las nuevas sucursales sin problemas.          |
+| **Medida de Respuesta**| El tiempo de respuesta se mantiene estable.                                      |
+
+### Escenario 3: Crecimiento de transacciones
+
+| **Elemento**         | **Descripción**                                                                 |
+|-----------------------|---------------------------------------------------------------------------------|
+| **Fuente**            | Aumento en el volumen de ventas.                                                |
+| **Estímulo**          | Incremento del 100% en el número de transacciones diarias.                      |
+| **Artefacto**         | Base de datos y servidor de aplicaciones.                                       |
+| **Ambiente**          | Entorno de producción.                                                          |
+| **Respuesta**         | El sistema procesa las transacciones sin retrasos.                               |
+| **Medida de Respuesta**| El tiempo de procesamiento no aumenta más del 5%.                               |
+
+---
+
+## 6. **Mantenibilidad**
+El sistema debe ser fácil de mantener y actualizar.
+
+### Escenario 1: Corrección de errores
+
+| **Elemento**         | **Descripción**                                                                 |
+|-----------------------|---------------------------------------------------------------------------------|
+| **Fuente**            | Equipo de desarrollo.                                                           |
+| **Estímulo**          | Necesidad de corregir un error en el módulo de ventas.                          |
+| **Artefacto**         | Código fuente y documentación del sistema.                                      |
+| **Ambiente**          | Entorno de desarrollo.                                                          |
+| **Respuesta**         | El equipo realiza los cambios en un tiempo razonable.                            |
+| **Medida de Respuesta**| El tiempo promedio para corregir un error es de 4 horas o menos.                |
+
+### Escenario 2: Actualización de funcionalidades
+
+| **Elemento**         | **Descripción**                                                                 |
+|-----------------------|---------------------------------------------------------------------------------|
+| **Fuente**            | Equipo de desarrollo.                                                           |
+| **Estímulo**          | Necesidad de agregar una nueva funcionalidad (ejemplo: reporte de ventas).      |
+| **Artefacto**         | Código fuente y documentación del sistema.                                      |
+| **Ambiente**          | Entorno de desarrollo.                                                          |
+| **Respuesta**         | El equipo implementa la funcionalidad sin afectar el sistema existente.          |
+| **Medida de Respuesta**| La funcionalidad se implementa en menos de 2 días.                              |
+
+### Escenario 3: Refactorización de código
+
+| **Elemento**         | **Descripción**                                                                 |
+|-----------------------|---------------------------------------------------------------------------------|
+| **Fuente**            | Equipo de desarrollo.                                                           |
+| **Estímulo**          | Necesidad de mejorar la estructura del código.                                  |
+| **Artefacto**         | Código fuente.                                                                  |
+| **Ambiente**          | Entorno de desarrollo.                                                          |
+| **Respuesta**         | El código se refactoriza sin introducir nuevos errores.                         |
+| **Medida de Respuesta**| El tiempo de refactorización es menor a 1 día.                                  |
+
+---
+
+## 7. **Fiabilidad**
+El sistema debe ser confiable y recuperarse rápidamente de fallos.
+
+### Escenario 1: Recuperación de fallos
+
+| **Elemento**         | **Descripción**                                                                 |
+|-----------------------|---------------------------------------------------------------------------------|
+| **Fuente**            | Fallo en el hardware o software.                                                |
+| **Estímulo**          | Caída del servidor o error en la base de datos.                                 |
+| **Artefacto**         | Sistema de respaldo y recuperación.                                             |
+| **Ambiente**          | Entorno de producción.                                                          |
+| **Respuesta**         | El sistema se recupera automáticamente y restaura los datos.                     |
+| **Medida de Respuesta**| El tiempo de recuperación es menor a 10 minutos.                                |
+
+### Escenario 2: Validación de datos
+
+| **Elemento**         | **Descripción**                                                                 |
+|-----------------------|---------------------------------------------------------------------------------|
+| **Fuente**            | Usuario del sistema.                                                            |
+| **Estímulo**          | Ingreso de datos incorrectos en un formulario.                                  |
+| **Artefacto**         | Sistema de validación de datos.                                                 |
+| **Ambiente**          | Entorno de producción.                                                          |
+| **Respuesta**         | El sistema detecta el error y solicita corrección.                               |
+| **Medida de Respuesta**| El error se detecta en menos de 1 segundo.                                      |
+
+### Escenario 3: Pruebas de estrés
+
+| **Elemento**         | **Descripción**                                                                 |
+|-----------------------|---------------------------------------------------------------------------------|
+| **Fuente**            | Equipo de pruebas.                                                              |
+| **Estímulo**          | Ejecución de pruebas de estrés en el sistema.                                   |
+| **Artefacto**         | Sistema de gestión de inventario.                                               |
+| **Ambiente**          | Entorno de pruebas.                                                             |
+| **Respuesta**         | El sistema no falla y mantiene su funcionalidad bajo carga extrema.             |
+| **Medida de Respuesta**| El sistema soporta 1,000 usuarios concurrentes sin fallos.                      |
+
+---
+
+## 8. **Portabilidad**
+El sistema debe poder migrarse a diferentes entornos sin problemas.
+
+### Escenario 1: Migración a nuevo servidor
+
+| **Elemento**         | **Descripción**                                                                 |
+|-----------------------|---------------------------------------------------------------------------------|
+| **Fuente**            | Equipo de TI.                                                                   |
+| **Estímulo**          | Necesidad de migrar el sistema a un nuevo servidor.                             |
+| **Artefacto**         | Aplicación y base de datos.                                                     |
+| **Ambiente**          | Entorno de producción.                                                          |
+| **Respuesta**         | El sistema se migra sin errores y funciona correctamente en el nuevo entorno.    |
+| **Medida de Respuesta**| La migración se completa en menos de 2 horas.                                   |
+
+### Escenario 2: Cambio de sistema operativo
+
+| **Elemento**         | **Descripción**                                                                 |
+|-----------------------|---------------------------------------------------------------------------------|
+| **Fuente**            | Equipo de TI.                                                                   |
+| **Estímulo**          | Necesidad de cambiar el sistema operativo del servidor.                         |
+| **Artefacto**         | Aplicación y base de datos.                                                     |
+| **Ambiente**          | Entorno de producción.                                                          |
+| **Respuesta**         | El sistema funciona correctamente en el nuevo sistema operativo.                |
+| **Medida de Respuesta**| El tiempo de adaptación es menor a 4 horas.                                     |
+
+### Escenario 3: Migración a la nube
+
+| **Elemento**         | **Descripción**                                                                 |
+|-----------------------|---------------------------------------------------------------------------------|
+| **Fuente**            | Equipo de TI.                                                                   |
+| **Estímulo**          | Necesidad de migrar el sistema a un entorno en la nube.                         |
+| **Artefacto**         | Aplicación y base de datos.                                                     |
+| **Ambiente**          | Entorno de producción.                                                          |
+| **Respuesta**         | El sistema se migra a la nube sin problemas.                                    |
+| **Medida de Respuesta**| La migración se completa en menos de 8 horas.                                   |
+
+---
+
+## 9. **Interoperabilidad**
+El sistema debe poder integrarse con otros sistemas externos.
+
+### Escenario 1: Integración con ERP
+
+| **Elemento**         | **Descripción**                                                                 |
+|-----------------------|---------------------------------------------------------------------------------|
+| **Fuente**            | Sistema externo (ERP).                                                          |
+| **Estímulo**          | Necesidad de intercambiar datos con el sistema de inventario.                  |
+| **Artefacto**         | API o interfaz de integración.                                                  |
+| **Ambiente**          | Entorno de producción.                                                          |
+| **Respuesta**         | El sistema intercambia datos correctamente con el ERP.                          |
+| **Medida de Respuesta**| El intercambio de datos se completa en menos de 1 segundo.                      |
+
+---
+
+### Diagrama de escenarios de calidad 
+![WhatsApp Image 2025-02-28 at 7 16 59 AM](https://github.com/user-attachments/assets/ba904048-ce83-4a73-b076-cb076a62ae6e)
