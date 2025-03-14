@@ -66,7 +66,6 @@ El sistema debe estar disponible el 99.9% del tiempo, incluso durante horas pico
 | **Medida de Respuesta**| El tiempo de inactividad no supera las 2 horas.                                 |
 
 ---
-
 ## 3. **Rendimiento**
 El sistema debe responder rápidamente, incluso bajo carga pesada.
 
@@ -104,7 +103,6 @@ El sistema debe responder rápidamente, incluso bajo carga pesada.
 | **Medida de Respuesta**| El tiempo de respuesta es menor a 1 segundo.                                    |
 
 ---
-
 ## 4. **Usabilidad**
 El sistema debe ser fácil de usar para todos los usuarios.
 
@@ -142,7 +140,6 @@ El sistema debe ser fácil de usar para todos los usuarios.
 | **Medida de Respuesta**| El 85% de los usuarios completan la tarea en menos de 5 minutos.                |
 
 ---
-
 ## 5. **Escalabilidad**
 El sistema debe soportar un crecimiento en el número de usuarios y transacciones.
 
@@ -180,7 +177,6 @@ El sistema debe soportar un crecimiento en el número de usuarios y transaccione
 | **Medida de Respuesta**| El tiempo de procesamiento no aumenta más del 5%.                               |
 
 ---
-
 ## 6. **Mantenibilidad**
 El sistema debe ser fácil de mantener y actualizar.
 
@@ -218,45 +214,6 @@ El sistema debe ser fácil de mantener y actualizar.
 | **Medida de Respuesta**| El tiempo de refactorización es menor a 1 día.                                  |
 
 ---
-
-## 7. **Fiabilidad**
-El sistema debe ser confiable y recuperarse rápidamente de fallos.
-
-### Escenario 1: Recuperación de fallos
-
-| **Elemento**         | **Descripción**                                                                 |
-|-----------------------|---------------------------------------------------------------------------------|
-| **Fuente**            | Fallo en el hardware o software.                                                |
-| **Estímulo**          | Caída del servidor o error en la base de datos.                                 |
-| **Artefacto**         | Sistema de respaldo y recuperación.                                             |
-| **Ambiente**          | Entorno de producción.                                                          |
-| **Respuesta**         | El sistema se recupera automáticamente y restaura los datos.                     |
-| **Medida de Respuesta**| El tiempo de recuperación es menor a 10 minutos.                                |
-
-### Escenario 2: Validación de datos
-
-| **Elemento**         | **Descripción**                                                                 |
-|-----------------------|---------------------------------------------------------------------------------|
-| **Fuente**            | Usuario del sistema.                                                            |
-| **Estímulo**          | Ingreso de datos incorrectos en un formulario.                                  |
-| **Artefacto**         | Sistema de validación de datos.                                                 |
-| **Ambiente**          | Entorno de producción.                                                          |
-| **Respuesta**         | El sistema detecta el error y solicita corrección.                               |
-| **Medida de Respuesta**| El error se detecta en menos de 1 segundo.                                      |
-
-### Escenario 3: Pruebas de estrés
-
-| **Elemento**         | **Descripción**                                                                 |
-|-----------------------|---------------------------------------------------------------------------------|
-| **Fuente**            | Equipo de pruebas.                                                              |
-| **Estímulo**          | Ejecución de pruebas de estrés en el sistema.                                   |
-| **Artefacto**         | Sistema de gestión de inventario.                                               |
-| **Ambiente**          | Entorno de pruebas.                                                             |
-| **Respuesta**         | El sistema no falla y mantiene su funcionalidad bajo carga extrema.             |
-| **Medida de Respuesta**| El sistema soporta 1,000 usuarios concurrentes sin fallos.                      |
-
----
-
 ## 8. **Portabilidad**
 El sistema debe poder migrarse a diferentes entornos sin problemas.
 
@@ -281,33 +238,6 @@ El sistema debe poder migrarse a diferentes entornos sin problemas.
 | **Ambiente**          | Entorno de producción.                                                          |
 | **Respuesta**         | El sistema funciona correctamente en el nuevo sistema operativo.                |
 | **Medida de Respuesta**| El tiempo de adaptación es menor a 4 horas.                                     |
-
-### Escenario 3: Migración a la nube
-
-| **Elemento**         | **Descripción**                                                                 |
-|-----------------------|---------------------------------------------------------------------------------|
-| **Fuente**            | Equipo de TI.                                                                   |
-| **Estímulo**          | Necesidad de migrar el sistema a un entorno en la nube.                         |
-| **Artefacto**         | Aplicación y base de datos.                                                     |
-| **Ambiente**          | Entorno de producción.                                                          |
-| **Respuesta**         | El sistema se migra a la nube sin problemas.                                    |
-| **Medida de Respuesta**| La migración se completa en menos de 8 horas.                                   |
-
----
-
-## 9. **Interoperabilidad**
-El sistema debe poder integrarse con otros sistemas externos.
-
-### Escenario 1: Integración con ERP
-
-| **Elemento**         | **Descripción**                                                                 |
-|-----------------------|---------------------------------------------------------------------------------|
-| **Fuente**            | Sistema externo (ERP).                                                          |
-| **Estímulo**          | Necesidad de intercambiar datos con el sistema de inventario.                  |
-| **Artefacto**         | API o interfaz de integración.                                                  |
-| **Ambiente**          | Entorno de producción.                                                          |
-| **Respuesta**         | El sistema intercambia datos correctamente con el ERP.                          |
-| **Medida de Respuesta**| El intercambio de datos se completa en menos de 1 segundo.                      |
 
 ---
 
