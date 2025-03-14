@@ -2,7 +2,7 @@
 
 ## 1. **Seguridad**
 El sistema debe garantizar la protección de datos sensibles y prevenir accesos no autorizados.
-## Escenario 1: Acceso no autorizado
+### Escenario 1: Acceso no autorizado
 | **Elemento**            | Usuario no autorizado (externo o interno).                        |
 |-------------------------|------------------------------------------------------------------|
 | **Estímulo**            | Intento de acceso no autorizado al sistema o a datos sensibles. |
@@ -11,7 +11,7 @@ El sistema debe garantizar la protección de datos sensibles y prevenir accesos 
 | **Respuesta**           | El sistema bloquea el acceso y registra el intento en un log de seguridad. |
 | **Medida de Respuesta** | El 99.9% de los intentos de acceso no autorizado son bloqueados exitosamente. |
 
-## Escenario 2: Ataque de fuerza bruta
+### Escenario 2: Ataque de fuerza bruta
 | **Elemento**            | Atacante externo.                                               |
 |-------------------------|------------------------------------------------------------------|
 | **Estímulo**            | Múltiples intentos fallidos de inicio de sesión en un corto período de tiempo. |
@@ -20,7 +20,7 @@ El sistema debe garantizar la protección de datos sensibles y prevenir accesos 
 | **Respuesta**           | El sistema bloquea la cuenta temporalmente y notifica al administrador. |
 | **Medida de Respuesta** | El 98% de las cuentas atacadas se bloquean correctamente después de 5 intentos fallidos en menos de 1 minuto. |
 
-## Escenario 3: Fuga de datos
+### Escenario 3: Fuga de datos
 | **Elemento**            | Usuario interno con acceso no autorizado.                        |
 |-------------------------|------------------------------------------------------------------|
 | **Estímulo**            | Intento de exportar datos sensibles (ejemplo: lista de clientes). |
