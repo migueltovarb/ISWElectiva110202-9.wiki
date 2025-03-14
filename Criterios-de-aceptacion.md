@@ -1,8 +1,8 @@
 ## Requisitos No Funcionales Arquitectura y Escenarios de Calidad
 
 
-## Criterios de aceptacion
-# 1. **Seguridad**
+# Criterios de aceptacion
+## 1. **Seguridad**
 El sistema debe garantizar la protección de datos sensibles y prevenir accesos no autorizados.
 ## Escenario 1: Acceso no autorizado
 | **Elemento**  | Usuario no autorizado (externo o interno). |
