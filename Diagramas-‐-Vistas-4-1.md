@@ -1,6 +1,6 @@
 ### **1. Vista de Despliegue** 
 
-![Despliegue (1)](https://github.com/user-attachments/assets/34fa752f-f620-43cb-8398-c05e113c59d8)
+![Despliegue (2)](https://github.com/user-attachments/assets/a5a24d08-7183-4474-a9eb-35d5a41883ca)
 
 ### **2. Vista Funcional**
   
