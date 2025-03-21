@@ -1,5 +1,6 @@
 ### **1. Vista de Contexto** 
 
+![ContxtoDiagrama](https://github.com/user-attachments/assets/613ff804-ae3f-4e80-b3a9-83fe1946e366)
 
 ### **2. Vista Funcional**
   
