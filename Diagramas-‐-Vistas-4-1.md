@@ -1,6 +1,6 @@
 ### **1. Vista de Despliegue** 
 
-![Captura de pantalla 2025-03-21 091858](https://github.com/user-attachments/assets/e7c33bb9-0209-4bad-8e34-64adfe359d4c)
+![Despliegue (1)](https://github.com/user-attachments/assets/34fa752f-f620-43cb-8398-c05e113c59d8)
 
 ### **2. Vista Funcional**
   
