@@ -1,4 +1,4 @@
-## Requisitos No Funcionales Arquitectura y Escenarios de Calidad
+## Requisitos No Funcionales y Escenarios de Calidad
 
 ## 1. **Seguridad**
 El sistema debe garantizar la protección de datos sensibles y prevenir accesos no autorizados.
