@@ -4,7 +4,7 @@
 
 ### **2. Vista Funcional**
   
-![image](https://github.com/user-attachments/assets/b7112bce-d93b-47a5-8ebd-fbce05a0c851)
+![image](https://github.com/user-attachments/assets/31f4ec86-8356-4a62-aaf3-4e1358d2c041)
 
 ### **3. Vista de Contexto** 
 
