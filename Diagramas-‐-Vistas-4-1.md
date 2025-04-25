@@ -12,8 +12,8 @@
 
 ### **4. Vista de Información**  
 
-![image](https://github.com/user-attachments/assets/0b91016a-d3bb-4d7f-99df-1527bfa2b077)
+![image](https://github.com/user-attachments/assets/d9f231c5-41a1-4abf-a9dc-c134aefdd54a)
 
 ### **5. Vista de Desarrollo**  
 
-![image](https://github.com/user-attachments/assets/64b99fc4-a033-4710-ae3f-c59bd577c441)
+![image](https://github.com/user-attachments/assets/95a57411-2e06-4580-acc6-deefc0a5f5dd)
