@@ -9,6 +9,7 @@ El sistema ha sido **desplegado en la nube mediante Microsoft Azure**, donde est
 🔗 [Ir al sistema (Frontend en Azure)](https://thankful-sand-03164120f.6.azurestaticapps.net)  
 🔗 [API REST (Backend en Azure)](https://backprofe-fwd0dbbmf3b0emhu.eastus-01.azurewebsites.net)
 
-Link De nuestro fork donde desarrollamos nuestro despliegue continuo : https://github.com/samumafu/ISWElectiva110202-9v2
+Link De nuestro fork donde desarrollamos nuestro despliegue continuo : 
+https://github.com/samumafu/ISWElectiva110202-9v2
 
 ---
