@@ -1,0 +1,1 @@
+https://thankful-sand-03164120f.6.azurestaticapps.net
