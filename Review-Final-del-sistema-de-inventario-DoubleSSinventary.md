@@ -7,7 +7,7 @@ Este proyecto corresponde al desarrollo de un **Sistema de Gestión de Inventari
 El sistema ha sido **desplegado en la nube mediante Microsoft Azure**, donde está disponible tanto el frontend como el backend.
 
 🔗 [Ir al sistema (Frontend en Azure)](https://thankful-sand-03164120f.6.azurestaticapps.net)  
-🔗 [API REST (Backend en Azure)](AQUÍ_EL_LINK_DEL_BACKEND)
+🔗 [API REST (Backend en Azure)](backprofe-fwd0dbbmf3b0emhu.eastus-01.azurewebsites.net)
 
 
 
